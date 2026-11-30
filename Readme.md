@@ -8,7 +8,7 @@ Sticky Pad 是一款支持便签、日记和跨设备同步的应用。
 
 | 平台 | GitHub | Gitee |
 | --- | --- | --- |
-| Windows x64 | [安装程序](https://github.com/Alpraline1999/StickyPad/releases/download/windows-v1.3.0/Sticky.Pad_1.3.0_x64-setup.exe) | [安装程序](https://gitee.com/yang19991111/StickyPad/releases/download/windows-v1.3.0/Sticky.Pad_1.3.0_x64-setup.exe) |
+| Windows x64 | [安装程序 1.3.1](https://github.com/Alpraline1999/StickyPad/releases/download/windows-v1.3.1/Sticky.Pad_1.3.1_x64-setup.exe) | [安装程序 1.3.1](https://gitee.com/yang19991111/StickyPad/releases/download/windows-v1.3.1/Sticky.Pad_1.3.1_x64-setup.exe) |
 | Linux X11 x86_64 | [Deb](https://github.com/Alpraline1999/StickyPad/releases/download/linux-x11-v1.3.0/Sticky.Pad_1.3.0_amd64.deb) · [AppImage](https://github.com/Alpraline1999/StickyPad/releases/download/linux-x11-v1.3.0/Sticky.Pad_1.3.0_amd64.AppImage) | [Deb](https://gitee.com/yang19991111/StickyPad/releases/download/linux-x11-v1.3.0/Sticky.Pad_1.3.0_amd64.deb) · [AppImage](https://gitee.com/yang19991111/StickyPad/releases/download/linux-x11-v1.3.0/Sticky.Pad_1.3.0_amd64.AppImage) |
 | Android | [APK 1.3.1](https://github.com/Alpraline1999/StickyPad/releases/download/android-v1.3.1/StickyPad-Android-1.3.1.apk) | [APK 1.3.1](https://gitee.com/yang19991111/StickyPad/releases/download/android-v1.3.1/StickyPad-Android-1.3.1.apk) |
 
